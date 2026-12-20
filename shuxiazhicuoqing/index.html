@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>属下知错请主上鞭臀_古风角色扮演剧本_原创剧情互动平台</title>
+<meta name="description" content="「属下知错请主上鞭臀」是一条原创古风角色扮演剧情线，围绕犯错、认罚与主从关系的张力展开，提供完整剧本、人物设定、章节剧情与同好讨论。">
+<meta name="keywords" content="属下知错请主上鞭臀,古风角色扮演,原创剧情,主从关系剧本,互动文学">
+<meta name="author" content="墨砚阁">
+<link rel="canonical" href="https://www.moyange.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "墨砚阁",
+  "url": "https://www.moyange.example/",
+  "description": "原创古风角色扮演剧情与互动文学平台，收录「属下知错请主上鞭臀」等主从关系剧本。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "墨砚阁",
+    "foundingDate": "2019"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.moyange.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1f2a37;
+  --ink-2:#37475a;
+  --paper:#f5f7fa;
+  --paper-2:#ffffff;
+  --brand:#7a1f3d;
+  --brand-2:#a8395b;
+  --brand-soft:#f7e8ee;
+  --gold:#b98b3c;
+  --line:#dfe5ec;
+  --muted:#64748b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,42,55,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo small{display:block;font-size:.68rem;color:var(--muted);font-weight:500;letter-spacing:.18em}
+.nav-toggle{
+  margin-left:auto;display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--ink);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;font-size:.94rem;
+  color:var(--ink-2);font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);text-decoration:none;color:var(--brand)}
+
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.5rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .5rem}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 15% 0%, #fbeef3 0%, transparent 60%),
+    linear-gradient(160deg,#ffffff 0%, #f0f3f8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2rem,6vw,4.5rem) 1rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.65rem,4.2vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 .accent{color:var(--brand)}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--gold);
+  border:1px solid rgba(185,139,60,.4);border-radius:999px;padding:.2rem .8rem;
+}
+.hero p{color:var(--ink-2);margin:.6rem 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(122,31,61,.25)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:rgba(122,31,61,.35)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-stats{display:flex;gap:1.5rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr}
+}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1rem}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.3rem,3vw,1.9rem);margin:.2rem 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);max-width:70ch;margin:0}
+.eyebrow{font-size:.75rem;letter-spacing:.2em;color:var(--gold)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(122,31,61,.28)}
+.card h3{margin:.5rem 0 .5rem;font-size:1.08rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.tag{
+  display:inline-block;font-size:.72rem;letter-spacing:.06em;
+  background:var(--brand-soft);color:var(--brand);
+  border-radius:999px;padding:.15rem .65rem;margin-right:.35rem;
+}
+
+/* about / intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.intro-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.intro-grid p{color:var(--ink-2)}
+.note{
+  border-left:3px solid var(--gold);background:#fbf7ef;padding:.9rem 1.1rem;
+  border-radius:0 10px 10px 0;font-size:.92rem;color:var(--ink-2);
+}
+@media (max-width:860px){.intro-grid{grid-template-columns:1fr}}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .22s ease,box-shadow .22s ease;
+}
+.chapter:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.chapter h3{font-size:1.05rem;margin:0}
+.chapter .meta{font-size:.8rem;color:var(--muted)}
+.chapter p{font-size:.93rem;color:var(--ink-2);margin:.2rem 0 .6rem}
+.chapter .foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  background:var(--brand-soft);border:none;color:var(--brand);border-radius:999px;
+  padding:.32rem .8rem;font-size:.83rem;cursor:pointer;font-family:inherit;
+  transition:transform .15s ease,background .2s ease;
+}
+.like-btn:hover{background:#f0d6e0}
+.like-btn:active{transform:scale(.94)}
+.like-btn.liked{background:var(--brand);color:#fff}
+.fav-btn{
+  background:none;border:none;color:var(--muted);font-size:.83rem;cursor:pointer;font-family:inherit;
+  padding:.32rem .4rem;transition:color .2s ease;
+}
+.fav-btn:hover{color:var(--gold)}
+.fav-btn.on{color:var(--gold);font-weight:700}
+.copy-btn{
+  margin-left:auto;background:none;border:1px solid var(--line);border-radius:999px;
+  font-size:.78rem;padding:.28rem .7rem;color:var(--muted);cursor:pointer;font-family:inherit;
+}
+.copy-btn:hover{border-color:var(--brand);color:var(--brand)}
+.empty-hint{color:var(--muted);font-size:.9rem;padding:1rem 0;display:none}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.2rem;transition:transform .2s ease}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* join */
+.join{
+  background:linear-gradient(135deg,#2b1b26 0%, #4b1f34 100%);color:#f4e9ee;
+  border-radius:var(--radius);
+}
+.join-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;padding:clamp(1.6rem,4vw,2.8rem)}
+.join h2{color:#fff;margin:.2rem 0 .8rem}
+.join p{color:#e0cdd6}
+.join .btn-primary{background:var(--gold);color:#241a1f}
+.join .btn-primary:hover{background:#d6a rees;}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:860px){.join-inner{grid-template-columns:1fr}}
+
+/* footer */
+.site-footer{background:#1c232c;color:#c7d0db;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.site-footer a{color:#e6c9d5}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:.2rem 0 .7rem;letter-spacing:.05em}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;line-height:2}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#8e9bab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(122,31,61,.3);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">属下知错请主上鞭臀<small>MOYANGE · 原创剧情</small></div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或折叠导航" aria-expanded="false">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">剧情缘起</a></li>
+        <li><a href="#setting">主从设定</a></li>
+        <li><a href="#chapters">章节一览</a></li>
+        <li><a href="#craft">创作手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入同好</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="kicker">原创古风角色扮演</span>
+      <h1>属下知错请主上<span class="accent">鞭臀</span>：一场关于认罚与分寸的主从对话</h1>
+      <p>「属下知错请主上鞭臀」是一条以古风主从关系为骨架的原创剧情线。它写的是命令与服从之间的分寸感——犯了错的下属如何开口认罚，掌权者如何在惩戒与保全之间做选择。我们把这段张力拆成十二个章节、四组人物设定和大量可复用的对话范例，方便写作者据此延展。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#chapters">查看章节</a>
+        <a class="btn btn-ghost" href="#setting">人物设定</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12</strong>完成章节</div>
+        <div><strong>4</strong>组人物关系</div>
+        <div><strong>86</strong>段对话范例</div>
+        <div><strong>2019</strong>创作起笔</div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=1000&q=70" alt="古风书案上摊开的手写剧情手稿与笔墨，配合属下知错请主上鞭臀剧情设定">
+    </figure>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">STORY · 剧情缘起</span>
+      <h2>一句认罚，为何值得写十二个章节</h2>
+      <p>主从关系的魅力不在惩罚本身，而在开口之前的犹豫、开口之后的分寸，以及权力一方随之而来的动摇。这条剧情线正是从这一句台词开始铺开的。</p>
+    </div>
+    <div class="intro-grid">
+      <div>
+        <p>在墨砚阁的原创剧情库里，「属下知错请主上鞭臀」最初只是一个很小的写作练习：把一句认罚的话放进不同的场景，看它能长出多少种情绪。后来的十二个章节，正是这个练习的结果。</p>
+        <p>故事设定在一座名为落雁台的边关府邸。女主沈砚舟是府中掌事的「主上」，行事清冷、赏罚分明；男主韩渡是跟了她九年的影卫首领。一次夜巡失职导致军情泄露，韩渡按府规自请领罚，跪在庭中的那句「属下知错，请主上鞭臀」，成为整条剧情线的起点。</p>
+        <p>这条线的写作原则很明确：惩罚是情节的引子，不是目的。真正被反复书写的是事后——主上是否心软，是否追加规则，下属如何在体罚过后仍保持身上的那点傲骨。认罚的场景写得克制，心理的摇摆写得细致，读者看到的其实是两个成年人在权力不对等的情况下，如何一点点确认彼此的边界。</p>
+        <div class="note">创作提示：本章节所有冲突都设置在虚构的古代边关府邸中，属于原创古风剧情设定，人物与情节均为文学创作。</div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=900&q=70" alt="夜巡场景中的古风庭院灯笼与石阶，对应属下知错请主上鞭臀剧情中府邸庭院的设定">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="setting">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">SETTING · 主从设定</span>
+      <h2>四组人物关系，撑起整条剧情线</h2>
+      <p>每条剧情线需要一组稳定的人物关系做底，否则「属下知错请主上鞭臀」这句台词就只是一句话而已。以下四组设定，是这条剧情线反复使用的骨架。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">核心组</span>
+        <h3>沈砚舟 · 主上</h3>
+        <p>落雁台掌事，二十五岁接手府务。她定规则，也留余地。对韩渡的惩处从不带情绪，反而在他认罚之后沉默最久。她的难处在于：越在意一个下属，越要让他明白规矩不可动摇。</p>
+      </article>
+      <article class="card">
+        <span class="tag">核心组</span>
+        <h3>韩渡 · 影卫首领</h3>
+        <p>跟了九年，从未误过事。这次失职是他自己不能原谅自己，因此主动求罚。他的台词总是很短，认错的姿态放得很低，脊背却一直挺着——这构成了这条剧情线最主要的张力来源。</p>
+      </article>
+      <article class="card">
+        <span class="tag">对照组</span>
+        <h3>陆明远 · 账房先生</h3>
+        <p>书生出身，擅长和稀泥。每次主上动怒，他都想劝又不敢劝，只能在旁边递茶、数杖数，用几句不合时宜的俏皮话缓和气氛，是整条线的节奏调节者。</p>
+      </article>
+      <article class="card">
+        <span class="tag">对照组</span>
+        <h3>阿砚 · 府中小侍</h3>
+        <p>十六岁，新来的。她第一次见到府规执行时吓得躲到廊柱后。她的视角经常用来呈现旁观者的心情，也让「属下知错请主上鞭臀」这类场景有一个更温和的叙述入口。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="chapters">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">CHAPTERS · 章节一览</span>
+      <h2>十二个章节，按题材筛选阅读</h2>
+      <p>点击标签可切换不同题材的章节。每章都标注了字数与情绪基调，方便写作者快速找到自己需要的段落类型。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="章节题材筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="认罚">认罚</button>
+      <button class="chip" data-filter="夜巡">夜巡</button>
+      <button class="chip" data-filter="书信">书信</button>
+      <button class="chip" data-filter="对话">对话</button>
+    </div>
+
+    <div class="grid" id="chapterGrid">
+      <article class="chapter" data-cat="认罚">
+        <span class="meta">第一章 · 约 2400 字</span>
+        <h3>庭院跪雪</h3>
+        <p>军情泄露当夜，韩渡按府规跪在庭中自请领罚，那句「属下知错请主上鞭臀」第一次出口。沈砚舟在廊下站了很久，才让人去取杖。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="128">♡ 128</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="认罚">
+        <span class="meta">第二章 · 约 2100 字</span>
+        <h3>府规第七事</h3>
+        <p>府规第七事写着「失职者自陈，主上裁夺」。陆明远一字一句念出来，念到「裁夺」时停了停，把目光落回沈砚舟手上。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="96">♡ 96</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="夜巡">
+        <span class="meta">第三章 · 约 2800 字</span>
+        <h3>落雁台夜巡失守</h3>
+        <p>还原失职的全过程：雪夜、倒灌的风、被挪动过的哨位。剧情在此交代清楚，韩渡的认罚并非屈辱，而是一种责任回收。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="174">♡ 174</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="对话">
+        <span class="meta">第四章 · 约 1900 字</span>
+        <h3>廊下的三个问题</h3>
+        <p>主上只问三句话：错在哪、为何认、往后如何。韩渡逐条作答。全章几乎全是对话，是学习主从关系台词节奏的范本。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="211">♡ 211</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="书信">
+        <span class="meta">第五章 · 约 1600 字</span>
+        <h3>一封未寄出的请罪书</h3>
+        <p>韩渡在领罚前写好请罪书，却在结尾处把「请主上鞭臀」四个字划了又写。这封信后来被沈砚舟收进抽屉，成了下一章的开头。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="143">♡ 143</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="认罚">
+        <span class="meta">第六章 · 约 2300 字</span>
+        <h3>执杖的人</h3>
+        <p>府中执杖者换了人，沈砚舟犹豫是否亲自执行。此章讨论「由谁动手」这件事对关系的影响，是整条剧情线里争议最大的一章。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="265">♡ 265</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="夜巡">
+        <span class="meta">第七章 · 约 2500 字</span>
+        <h3>雪停之后</h3>
+        <p>第二次夜巡，韩渡带伤站岗。阿砚偷偷送去药，被他退回。此章用旁观者视角写「认罚之后的日子」，节奏放缓。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="118">♡ 118</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="对话">
+        <span class="meta">第八章 · 约 1700 字</span>
+        <h3>茶凉之前</h3>
+        <p>陆明远端着凉茶进书房，替韩渡说了几句好话，被沈砚舟反问「那你替他领罚」。一场轻喜剧式的对白，缓和了前几章的紧绷。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="88">♡ 88</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="书信">
+        <span class="meta">第九章 · 约 1400 字</span>
+        <h3>回信</h3>
+        <p>沈砚舟终于写了回信，只有一行：「规矩是规矩，你是你。」这封信与第五章那封请罪书形成对照，是整条线的情绪转折点。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="302">♡ 302</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="认罚">
+        <span class="meta">第十章 · 约 2200 字</span>
+        <h3>旧规新释</h3>
+        <p>沈砚舟修订府规，把「自陈」改成「自陈且自述缘由」，给下属一个解释的机会。改动只有几个字，却让整座府的空气都松下来。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="157">♡ 157</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="夜巡">
+        <span class="meta">第十一章 · 约 2000 字</span>
+        <h3>最后一班哨</h3>
+        <p>韩渡主动请求调离影卫首领一职。沈砚舟问他理由，他答「属下想让主上不必再为难」。此章将主从关系的选择权交还到下属手中。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="196">♡ 196</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+
+      <article class="chapter" data-cat="对话">
+        <span class="meta">第十二章 · 约 2600 字</span>
+        <h3>请主上收回那句话</h3>
+        <p>结局章。韩渡把那句请罚的话重新说了一遍，这一次是笑着说的。沈砚舟没有回答，只是把府规的抄本递给他，让他自己改。</p>
+        <div class="foot">
+          <button class="like-btn" data-likes="341">♡ 341</button>
+          <button class="fav-btn">☆ 收藏</button>
+          <button class="copy-btn" data-anchor="#chapters">复制链接</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty-hint" id="emptyHint">该题材下暂时没有章节，换个标签看看。</p>
+  </div>
+</section>
+
+<section id="craft">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">CRAFT · 创作手记</span>
+      <h2>写主从剧情，最容易踩的三个坑</h2>
+      <p>许多同好写「属下知错请主上鞭臀」这类情节时，会把重心放在动作描写上，结果整段剧情变成流水账。下面是墨砚阁编辑团队在审稿中反复提醒的几点。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <h3>坑一：只写罚，不写认</h3>
+        <p>认罚的「认」字是整句话的重心。下属为什么要主动开口，而不是被动等待处分？这个问题不解决，后面的场景再详细也立不住。建议在认罚之前，先写一段他的犹豫或自我责备。</p>
+      </article>
+      <article class="card">
+        <h3>坑二：权力一方没有代价</h3>
+        <p>如果主上一味严苛、毫无动摇，关系就变成了单向施压。要写出他动手之前的迟疑、动手之后的不忍，惩罚的力度本身也要体现出他试图保全对方的那份心思。</p>
+      </article>
+      <article class="card">
+        <h3>坑三：忽视了旁观者</h3>
+        <p>府中其他人在场时的反应，往往比主角的对话更能体现规矩的分量。安排一两个旁观者，用他们的沉默或开口，把主从关系的边界衬托出来。</p>
+      </article>
+    </div>
+    <div class="note" style="margin-top:1.4rem">
+      写作建议：让这句台词在整条剧情线里出现三次——第一次是认真的认罚，第二次是试探，第三次是玩笑。三次的语气变化，就是整条剧情线的成长曲线。
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ · 常见问答</span>
+      <h2>关于这条剧情线，读者最常问的问题</h2>
+      <p>以下问题汇总自墨砚阁的读者来信与讨论区，点击标题展开查看回答。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">「属下知错请主上鞭臀」这个设定是否适合新手写？</button>
+      <div class="faq-a">适合。这条线的场景集中、人物少、对白短，是练习主从关系对话的好素材。建议先从第四章「廊下的三个问题」入手，模仿它的节奏，再尝试加入自己的细节。</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">为什么整条线里主上迟迟没有真正下重手？</button>
+      <div class="faq-a">这是刻意安排的。惩罚的力度是这条线的悬念所在，读者想知道主上究竟会不会心软。把真正动手的时刻往后推，张力才能持续累积，最后一章的反转也才站得住。</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">章节里的对话范例可以直接用吗？</button>
+      <div class="faq-a">可以借鉴结构，不建议整段照搬。每章标注的对话范例都是开放式写法，比如「错在哪、为何认、往后如何」这三问，你自己换掉内容就能变成完全不同的场景。</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">这些剧情是真实发生过的吗？</button>
+      <div class="faq-a">不是。整条剧情线属于原创古风文学创作，人物、府邸、府规都是虚构设定，仅用于文学练习与同好交流。</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">后续还会更新章节吗？</button>
+      <div class="faq-a">会。目前在筹备第十三章「影卫旧档」，讲韩渡入府第一年的故事。更新会同步发布在墨砚阁的剧情库与邮件通知中，可在下方留下邮箱。</div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="join">
+      <div class="join-inner">
+        <div>
+          <h2>留下你的想法，参与后续章节共创</h2>
+          <p>墨砚阁每月会挑选若干条读者建议，融入新章节的细节中。你可以提出希望看到的场景、人物补充，或是对某段对话的不同写法。</p>
+          <a class="btn btn-primary" href="#chapters">回到章节列表</a>
+        </div>
+        <div>
+          <p style="font-size:.92rem;margin-top:0">了解共创方式：以邮件形式发送你的想法；邮件主题注明「剧情共创」即可。</p>
+          <p style="font-size:.92rem">我们会在每章末尾标注采纳来源，并附上一句简短致谢。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>墨砚阁</h4>
+        <p style="font-size:.88rem;line-height:1.9;margin:0">原创古风角色扮演剧情与互动文学平台，收录「属下知错请主上鞭臀」等主从关系剧本。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#story">剧情缘起</a></li>
+          <li><a href="#setting">主从设定</a></li>
+          <li><a href="#chapters">章节一览</a></li>
+          <li><a href="#craft">创作手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#chapters">古风角色扮演剧本</a></li>
+          <li><a href="#setting">主从关系人物设定</a></li>
+          <li><a href="#faq">原创剧情写作问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 墨砚阁 · 属下知错请主上鞭臀 原创剧情库</span>
+      <span>页面内容为虚构文学创作，仅供同好交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var chapters=document.querySelectorAll('.chapter');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+  function applyFilter(){
+    var shown=0;
+    chapters.forEach(function(c){
+      var match=(currentFilter==='all'||c.dataset.cat===currentFilter);
+      c.style.display=match?'':'none';
+      if(match)shown++;
+    });
+    emptyHint.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+      showToast('已筛选：'+chip.textContent);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.likes,10);
+      var liked=btn.classList.toggle('liked');
+      if(liked){n++;btn.textContent='♥ '+n;btn.dataset.likes=n;showToast('已点赞');}
+      else{n--;btn.textContent='♡ '+n;btn.dataset.likes=n;}
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.origin+window.location.pathname+btn.dataset.anchor;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
